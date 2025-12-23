@@ -1,0 +1,688 @@
+2025-12-19 16:33:03,485 | INFO | === INICIO PROCESO ===
+2025-12-19 16:33:03,487 | INFO | Conectando a SQL Server...
+2025-12-19 16:33:03,512 | INFO | Leyendo conductores...
+2025-12-19 16:33:07,753 | INFO | Leyendo vehículos...
+2025-12-19 16:33:08,489 | ERROR | FALLÓ EL PROCESO: No encontré ningún Excel en: C:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\inbox
+Tip: dejá el archivo descargado de EFISAT dentro de C:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\inbox
+Traceback (most recent call last):
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main.py", line 347, in <module>
+    main()
+    ~~~~^^
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main.py", line 192, in main
+    ruta_viajes = find_latest_excel(INBOX_DIR)
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main.py", line 55, in find_latest_excel
+    raise FileNotFoundError(
+    ...<2 lines>...
+    )
+FileNotFoundError: No encontré ningún Excel en: C:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\inbox
+Tip: dejá el archivo descargado de EFISAT dentro de C:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\inbox
+2025-12-19 16:34:13,892 | INFO | === INICIO PROCESO ===
+2025-12-19 16:34:13,893 | INFO | Conectando a SQL Server...
+2025-12-19 16:34:13,914 | INFO | Leyendo conductores...
+2025-12-19 16:34:18,074 | INFO | Leyendo vehículos...
+2025-12-19 16:34:19,753 | INFO | Usando archivo: Viajes.xlsx
+2025-12-19 16:34:20,361 | INFO | Exportando histórico: Viajes_Corregido_20251219_1634.xlsx
+2025-12-19 16:34:20,997 | INFO | Actualizando LATEST: Viajes_Corregido_LATEST.xlsx
+2025-12-19 16:34:21,632 | INFO | Resumen Verificacion:
+2025-12-19 16:34:21,632 | INFO |   - Ok: 4017
+2025-12-19 16:34:21,632 | INFO |   - Sin Loggeo: 392
+2025-12-19 16:34:21,633 | INFO |   - CUIL/DNI incorrecto: 23
+2025-12-19 16:34:21,633 | INFO |   - Formato Erroneo: 9
+2025-12-19 16:34:21,634 | INFO | === FIN OK ===
+2025-12-19 16:35:00,761 | INFO | === INICIO PROCESO ===
+2025-12-19 16:35:00,763 | INFO | Conectando a SQL Server...
+2025-12-19 16:35:00,782 | INFO | Leyendo conductores...
+2025-12-19 16:35:04,867 | INFO | Leyendo vehículos...
+2025-12-19 16:35:05,890 | INFO | Usando archivo: Viajes.xlsx
+2025-12-19 16:35:06,457 | INFO | Exportando histórico: Viajes_Corregido_20251219_1635.xlsx
+2025-12-19 16:35:07,081 | INFO | Actualizando LATEST: Viajes_Corregido_LATEST.xlsx
+2025-12-19 16:35:07,753 | INFO | Resumen Verificacion:
+2025-12-19 16:35:07,754 | INFO |   - Ok: 4017
+2025-12-19 16:35:07,755 | INFO |   - Sin Loggeo: 392
+2025-12-19 16:35:07,755 | INFO |   - CUIL/DNI incorrecto: 23
+2025-12-19 16:35:07,755 | INFO |   - Formato Erroneo: 9
+2025-12-19 16:35:07,756 | INFO | === FIN OK ===
+2025-12-19 16:38:31,626 | INFO | === INICIO PROCESO ===
+2025-12-19 16:38:31,627 | INFO | Conectando a SQL Server...
+2025-12-19 16:38:31,650 | INFO | Leyendo conductores...
+2025-12-19 16:38:35,936 | INFO | Leyendo vehículos...
+2025-12-19 16:38:38,017 | INFO | Usando archivo: Viajes.xlsx
+2025-12-19 16:38:38,548 | INFO | Exportando histórico: Viajes_Corregido_20251219_1638.xlsx
+2025-12-19 16:38:39,157 | INFO | Actualizando LATEST: Viajes_Corregido_LATEST.xlsx
+2025-12-19 16:38:39,796 | INFO | Resumen Verificacion:
+2025-12-19 16:38:39,797 | INFO |   - Ok: 4017
+2025-12-19 16:38:39,797 | INFO |   - Sin Loggeo: 392
+2025-12-19 16:38:39,798 | INFO |   - CUIL/DNI incorrecto: 23
+2025-12-19 16:38:39,798 | INFO |   - Formato Erroneo: 9
+2025-12-19 16:38:39,799 | INFO | === FIN OK ===
+2025-12-19 17:40:24,402 | INFO | === INICIO PROCESO ===
+2025-12-19 17:40:24,404 | INFO | Conectando a SQL Server...
+2025-12-19 17:40:24,436 | INFO | Leyendo conductores...
+2025-12-19 17:40:28,630 | INFO | Leyendo vehículos...
+2025-12-19 17:40:30,183 | INFO | Usando archivo: Viajes.xlsx
+2025-12-19 17:40:30,185 | ERROR | FALLÓ EL PROCESO: [Errno 13] Permission denied: 'C:\\Users\\averg\\OneDrive\\Documentos\\Scripts\\Integraciones\\input\\Viajes.xlsx'
+Traceback (most recent call last):
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main.py", line 347, in <module>
+    main()
+    ~~~~^^
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main.py", line 195, in main
+    viajes = pd.read_excel(ruta_viajes, sheet_name="Viajes")
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\excel\_base.py", line 495, in read_excel
+    io = ExcelFile(
+        io,
+    ...<2 lines>...
+        engine_kwargs=engine_kwargs,
+    )
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\excel\_base.py", line 1550, in __init__
+    ext = inspect_excel_format(
+        content_or_path=path_or_buffer, storage_options=storage_options
+    )
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\excel\_base.py", line 1402, in inspect_excel_format
+    with get_handle(
+         ~~~~~~~~~~^
+        content_or_path, "rb", storage_options=storage_options, is_text=False
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as handle:
+    ^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\common.py", line 882, in get_handle
+    handle = open(handle, ioargs.mode)
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\averg\\OneDrive\\Documentos\\Scripts\\Integraciones\\input\\Viajes.xlsx'
+2025-12-19 17:40:50,138 | INFO | === INICIO PROCESO ===
+2025-12-19 17:40:50,139 | INFO | Conectando a SQL Server...
+2025-12-19 17:40:50,158 | INFO | Leyendo conductores...
+2025-12-19 17:40:54,552 | INFO | Leyendo vehículos...
+2025-12-19 17:40:55,403 | INFO | Usando archivo: Viajes.xlsx
+2025-12-19 17:40:56,131 | INFO | Exportando histórico: Viajes_Corregido_20251219_1740.xlsx
+2025-12-19 17:40:56,781 | INFO | Actualizando LATEST: Viajes_Corregido_LATEST.xlsx
+2025-12-19 17:40:57,440 | INFO | Resumen Verificacion:
+2025-12-19 17:40:57,441 | INFO |   - Ok: 4017
+2025-12-19 17:40:57,442 | INFO |   - Sin Loggeo: 392
+2025-12-19 17:40:57,442 | INFO |   - CUIL/DNI incorrecto: 23
+2025-12-19 17:40:57,443 | INFO |   - Formato Erroneo: 9
+2025-12-19 17:40:57,443 | INFO | === FIN OK ===
+2025-12-22 10:27:50,545 | INFO | === INICIO PROCESO ===
+2025-12-22 10:27:50,568 | INFO | Conectando a SQL Server...
+2025-12-22 10:27:50,680 | INFO | Leyendo conductores...
+2025-12-22 10:27:55,780 | INFO | Leyendo vehículos...
+2025-12-22 10:27:57,370 | INFO | Usando archivo: Viajes.xlsx
+2025-12-22 10:27:57,372 | ERROR | FALLÓ EL PROCESO: [Errno 13] Permission denied: 'C:\\Users\\averg\\OneDrive\\Documentos\\Scripts\\Integraciones\\input\\Viajes.xlsx'
+Traceback (most recent call last):
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main2.py", line 392, in <module>
+    main()
+    ~~~~^^
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main2.py", line 195, in main
+    viajes = pd.read_excel(ruta_viajes, sheet_name="Viajes")
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\excel\_base.py", line 495, in read_excel
+    io = ExcelFile(
+        io,
+    ...<2 lines>...
+        engine_kwargs=engine_kwargs,
+    )
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\excel\_base.py", line 1550, in __init__
+    ext = inspect_excel_format(
+        content_or_path=path_or_buffer, storage_options=storage_options
+    )
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\excel\_base.py", line 1402, in inspect_excel_format
+    with get_handle(
+         ~~~~~~~~~~^
+        content_or_path, "rb", storage_options=storage_options, is_text=False
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as handle:
+    ^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\common.py", line 882, in get_handle
+    handle = open(handle, ioargs.mode)
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\averg\\OneDrive\\Documentos\\Scripts\\Integraciones\\input\\Viajes.xlsx'
+2025-12-22 10:28:06,114 | INFO | === INICIO PROCESO ===
+2025-12-22 10:28:06,116 | INFO | Conectando a SQL Server...
+2025-12-22 10:28:06,139 | INFO | Leyendo conductores...
+2025-12-22 10:28:10,629 | INFO | Leyendo vehículos...
+2025-12-22 10:28:11,525 | INFO | Usando archivo: Viajes.xlsx
+2025-12-22 10:28:12,453 | INFO | Exportando histórico: Viajes_Corregido_20251222_1028.xlsx
+2025-12-22 10:28:13,071 | INFO | Actualizando LATEST: Viajes_Corregido_LATEST.xlsx
+2025-12-22 10:28:13,075 | ERROR | FALLÓ EL PROCESO: [Errno 13] Permission denied: 'C:\\Users\\averg\\OneDrive\\Documentos\\Scripts\\Integraciones\\output\\Viajes_Corregido_LATEST.xlsx'
+Traceback (most recent call last):
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main2.py", line 392, in <module>
+    main()
+    ~~~~^^
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main2.py", line 377, in main
+    viajes.to_excel(out_latest, index=False)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\generic.py", line 2436, in to_excel
+    formatter.write(
+    ~~~~~~~~~~~~~~~^
+        excel_writer,
+        ^^^^^^^^^^^^^
+    ...<6 lines>...
+        engine_kwargs=engine_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\formats\excel.py", line 943, in write
+    writer = ExcelWriter(
+        writer,
+    ...<2 lines>...
+        engine_kwargs=engine_kwargs,
+    )
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\excel\_openpyxl.py", line 61, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        path,
+        ^^^^^
+    ...<3 lines>...
+        engine_kwargs=engine_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\excel\_base.py", line 1246, in __init__
+    self._handles = get_handle(
+                    ~~~~~~~~~~^
+        path, mode, storage_options=storage_options, is_text=False
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\common.py", line 882, in get_handle
+    handle = open(handle, ioargs.mode)
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\averg\\OneDrive\\Documentos\\Scripts\\Integraciones\\output\\Viajes_Corregido_LATEST.xlsx'
+2025-12-22 10:28:21,213 | INFO | === INICIO PROCESO ===
+2025-12-22 10:28:21,215 | INFO | Conectando a SQL Server...
+2025-12-22 10:28:21,236 | INFO | Leyendo conductores...
+2025-12-22 10:28:25,577 | INFO | Leyendo vehículos...
+2025-12-22 10:28:27,306 | INFO | Usando archivo: Viajes.xlsx
+2025-12-22 10:28:27,908 | INFO | Exportando histórico: Viajes_Corregido_20251222_1028.xlsx
+2025-12-22 10:28:28,555 | INFO | Actualizando LATEST: Viajes_Corregido_LATEST.xlsx
+2025-12-22 10:28:29,196 | INFO | Resumen Verificacion:
+2025-12-22 10:28:29,197 | INFO |   - Ok: 4017
+2025-12-22 10:28:29,198 | INFO |   - Sin Loggeo: 392
+2025-12-22 10:28:29,198 | INFO |   - CUIL/DNI incorrecto: 23
+2025-12-22 10:28:29,199 | INFO |   - Formato Erroneo: 9
+2025-12-22 10:28:29,199 | INFO | === FIN OK ===
+2025-12-22 10:48:45,217 | INFO | === INICIO PROCESO ===
+2025-12-22 10:48:45,219 | INFO | Conectando a SQL Server...
+2025-12-22 10:48:45,252 | INFO | Leyendo vehículos...
+2025-12-22 10:48:49,420 | INFO | Usando archivo: Viajes.xlsx
+2025-12-22 10:48:50,754 | INFO | Exportado histórico: Viajes_Corregido_20251222_1048.xlsx
+2025-12-22 10:48:50,755 | INFO | Actualizado: Viajes_Corregido_LATEST.xlsx
+2025-12-22 10:48:50,755 | INFO | Resumen por EstadoUnidad:
+2025-12-22 10:48:50,756 | INFO |   - nan: 3930
+2025-12-22 10:48:50,757 | INFO |   - Baja - CAMBIO DE AREA: 312
+2025-12-22 10:48:50,757 | INFO |   - Activa: 199
+2025-12-22 10:48:50,758 | INFO | === FIN OK ===
+2025-12-22 10:53:04,480 | INFO | === INICIO PROCESO ===
+2025-12-22 10:53:04,482 | INFO | Conectando a SQL Server...
+2025-12-22 10:53:04,505 | INFO | Leyendo vehículos...
+2025-12-22 10:53:10,103 | INFO | Usando archivo: Viajes.xlsx
+2025-12-22 10:53:10,614 | INFO | Patentes en viajes: 151
+2025-12-22 10:53:10,614 | INFO | Patentes en vehiculos: 649
+2025-12-22 10:53:10,615 | INFO | Intersección (matches posibles): 9
+2025-12-22 10:53:10,615 | INFO | Ejemplos NO matchean (viajes): ['AG751TJ', 'AF793AJ', 'AG590DL', 'AG159CP', 'AG307UT', 'AH130QW', 'AG234DS', 'AG590DM', 'AF767WG', 'AF642RK', 'AH143MO', 'AF203ZJ', 'AG231FB', 'AG341QE', 'AH330TL', 'AD717MP', 'AD842NH', 'AE193TK', 'AH560RP', 'AG461NX']
+2025-12-22 10:53:10,616 | INFO | Muestra Grouping vs Patente (primeras 30):
+2025-12-22 10:53:10,617 | INFO |   Total  ->  TOTAL
+2025-12-22 10:53:10,617 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:53:10,618 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:53:10,618 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:53:10,618 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:53:10,618 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:53:10,619 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:53:10,619 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:53:10,619 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:53:10,619 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:53:10,620 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:53:10,620 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:53:10,620 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:53:10,621 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:53:10,622 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:53:10,622 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:53:10,623 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:53:10,623 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:53:10,624 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:53:10,624 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:53:10,625 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:53:10,626 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:53:10,626 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:53:10,627 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:53:10,627 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:53:10,628 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:53:10,629 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:53:10,630 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:53:10,631 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:53:10,631 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:53:10,632 | INFO | Vehículos con Departamento NULL: 0
+2025-12-22 10:53:11,054 | ERROR | ERROR: [Errno 13] Permission denied: 'C:\\Users\\averg\\OneDrive\\Documentos\\Scripts\\Integraciones\\output\\Viajes_Corregido_LATEST.xlsx'
+Traceback (most recent call last):
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main2.py", line 221, in <module>
+    main()
+    ~~~~^^
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main2.py", line 204, in main
+    viajes.to_excel(out_latest, index=False)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\generic.py", line 2436, in to_excel
+    formatter.write(
+    ~~~~~~~~~~~~~~~^
+        excel_writer,
+        ^^^^^^^^^^^^^
+    ...<6 lines>...
+        engine_kwargs=engine_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\formats\excel.py", line 943, in write
+    writer = ExcelWriter(
+        writer,
+    ...<2 lines>...
+        engine_kwargs=engine_kwargs,
+    )
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\excel\_openpyxl.py", line 61, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        path,
+        ^^^^^
+    ...<3 lines>...
+        engine_kwargs=engine_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\excel\_base.py", line 1246, in __init__
+    self._handles = get_handle(
+                    ~~~~~~~~~~^
+        path, mode, storage_options=storage_options, is_text=False
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\common.py", line 882, in get_handle
+    handle = open(handle, ioargs.mode)
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\averg\\OneDrive\\Documentos\\Scripts\\Integraciones\\output\\Viajes_Corregido_LATEST.xlsx'
+2025-12-22 10:56:09,348 | INFO | === INICIO PROCESO ===
+2025-12-22 10:56:09,350 | INFO | Conectando a SQL Server...
+2025-12-22 10:56:09,371 | INFO | Leyendo vehículos...
+2025-12-22 10:56:17,136 | INFO | Usando archivo: Viajes.xlsx
+2025-12-22 10:56:17,628 | INFO | Patentes en viajes: 151
+2025-12-22 10:56:17,629 | INFO | Patentes en vehiculos: 649
+2025-12-22 10:56:17,629 | INFO | Intersección (matches posibles): 9
+2025-12-22 10:56:17,630 | INFO | Ejemplos NO matchean (viajes): ['AH476UE', 'AE779MQ', 'AF494WA', 'AE887ZN', 'AD717MP', 'AH143MO', 'AF793AH', 'AD496UO', 'AD200DL', 'AG679UQ', 'AG761EN', 'AG061HY', 'AF507QV', 'AF293ON', 'AD288NM', 'AG075NM', 'AH199DI', 'AE734TR', 'AG527SD', 'AG112HW']
+2025-12-22 10:56:17,631 | INFO | Muestra Grouping vs Patente (primeras 30):
+2025-12-22 10:56:17,632 | INFO |   Total  ->  TOTAL
+2025-12-22 10:56:17,632 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:56:17,632 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:56:17,633 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:56:17,633 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:56:17,634 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:56:17,634 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:56:17,634 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:56:17,635 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:56:17,635 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:56:17,636 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:56:17,636 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:56:17,637 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:56:17,637 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:56:17,637 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:56:17,638 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:56:17,638 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:56:17,638 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:56:17,639 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:56:17,639 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:56:17,640 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:56:17,640 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:56:17,640 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:56:17,641 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:56:17,641 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:56:17,642 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:56:17,643 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:56:17,643 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:56:17,644 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:56:17,645 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:56:17,646 | INFO | Vehículos con Departamento NULL: 0
+2025-12-22 10:56:18,439 | INFO | Exportado histórico: Viajes_Corregido_20251222_1056.xlsx
+2025-12-22 10:56:18,439 | INFO | Actualizado: Viajes_Corregido_LATEST.xlsx
+2025-12-22 10:56:18,440 | INFO | Resumen por EstadoUnidad:
+2025-12-22 10:56:18,441 | INFO |   - nan: 3930
+2025-12-22 10:56:18,441 | INFO |   - Baja - CAMBIO DE AREA: 312
+2025-12-22 10:56:18,442 | INFO |   - Activa: 199
+2025-12-22 10:56:18,443 | INFO | === FIN OK ===
+2025-12-22 10:58:39,818 | INFO | === INICIO PROCESO ===
+2025-12-22 10:58:39,820 | INFO | Conectando a SQL Server...
+2025-12-22 10:58:39,839 | INFO | Leyendo vehículos...
+2025-12-22 10:58:43,894 | INFO | Usando archivo: Viajes.xlsx
+2025-12-22 10:58:44,397 | INFO | Patentes en viajes: 150
+2025-12-22 10:58:44,398 | INFO | Patentes en vehiculos: 649
+2025-12-22 10:58:44,398 | INFO | Intersección (matches posibles): 9
+2025-12-22 10:58:44,399 | INFO | Ejemplos NO matchean (viajes): ['AG660ZA', 'AE802RW', 'AE734TR', 'AG408DQ', 'AE842YW', 'AE779MQ', 'AG560RR', 'AE842YV', 'AG341QE', 'AG702HC', 'AF767WH', 'AF793AJ', 'AE802RT', 'AG671QH', 'AG525KW', 'AG527SD', 'AG667LP', 'AE799FW', 'AG751TJ', 'AG154EG']
+2025-12-22 10:58:44,399 | INFO | Muestra Grouping vs Patente (primeras 30):
+2025-12-22 10:58:44,400 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:58:44,400 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:58:44,400 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:58:44,401 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:58:44,401 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:58:44,401 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:58:44,401 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:58:44,402 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:58:44,402 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:58:44,402 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:58:44,402 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:58:44,403 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:58:44,403 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:58:44,403 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:58:44,404 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:58:44,404 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:58:44,404 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 10:58:44,405 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:58:44,405 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:58:44,405 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:58:44,405 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:58:44,406 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:58:44,406 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:58:44,406 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:58:44,406 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:58:44,406 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:58:44,407 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:58:44,407 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:58:44,407 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:58:44,407 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 10:58:44,408 | INFO | Vehículos con Departamento NULL: 0
+2025-12-22 10:58:45,212 | INFO | Exportado histórico: Viajes_Corregido_20251222_1058.xlsx
+2025-12-22 10:58:45,212 | INFO | Actualizado: Viajes_Corregido_LATEST.xlsx
+2025-12-22 10:58:45,212 | INFO | Resumen por EstadoUnidad:
+2025-12-22 10:58:45,214 | INFO |   - nan: 3928
+2025-12-22 10:58:45,214 | INFO |   - Baja - CAMBIO DE AREA: 312
+2025-12-22 10:58:45,215 | INFO |   - Activa: 199
+2025-12-22 10:58:45,215 | INFO | === FIN OK ===
+2025-12-22 11:02:07,961 | INFO | === INICIO PROCESO ===
+2025-12-22 11:02:07,964 | INFO | Conectando a SQL Server...
+2025-12-22 11:02:08,001 | INFO | Leyendo vehículos...
+2025-12-22 11:02:12,182 | INFO | Usando archivo: Viajes.xlsx
+2025-12-22 11:02:12,689 | INFO | Patentes en viajes: 150
+2025-12-22 11:02:12,690 | INFO | Patentes en vehiculos: 1964
+2025-12-22 11:02:12,691 | INFO | Intersección (matches posibles): 150
+2025-12-22 11:02:12,691 | INFO | Ejemplos NO matchean (viajes): []
+2025-12-22 11:02:12,691 | INFO | Muestra Grouping vs Patente (primeras 30):
+2025-12-22 11:02:12,692 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:02:12,693 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:02:12,693 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:02:12,694 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:02:12,694 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:02:12,695 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:02:12,695 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:02:12,696 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:02:12,697 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:02:12,697 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:02:12,697 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:02:12,697 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:02:12,698 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:02:12,698 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:02:12,699 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:02:12,699 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:02:12,699 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:02:12,700 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:02:12,700 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:02:12,700 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:02:12,701 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:02:12,701 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:02:12,702 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:02:12,703 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:02:12,703 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:02:12,704 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:02:12,704 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:02:12,705 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:02:12,705 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:02:12,706 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:02:12,706 | INFO | Vehículos con Departamento NULL: 11
+2025-12-22 11:02:13,542 | INFO | Exportado histórico: Viajes_Corregido_20251222_1102.xlsx
+2025-12-22 11:02:13,543 | INFO | Actualizado: Viajes_Corregido_LATEST.xlsx
+2025-12-22 11:02:13,543 | INFO | Resumen por EstadoUnidad:
+2025-12-22 11:02:13,545 | INFO |   - Activa: 4439
+2025-12-22 11:02:13,545 | INFO |   - Inactiva: 51
+2025-12-22 11:02:13,546 | INFO | === FIN OK ===
+2025-12-22 11:04:57,030 | INFO | === INICIO PROCESO ===
+2025-12-22 11:04:57,032 | INFO | Conectando a SQL Server...
+2025-12-22 11:04:57,053 | INFO | Leyendo vehículos...
+2025-12-22 11:05:01,171 | ERROR | ERROR: (pyodbc.ProgrammingError) ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near the keyword 'FROM'. (156) (SQLExecDirectW)")
+[SQL: 
+        SELECT
+            v.veh_idVehiculo,
+            v.veh_Dominio,
+            d.dep_Descripcion AS Departamento,
+            --v.veh_Activo,
+            --v.veh_MotivoBaja
+        FROM dbo.Vehiculo AS v
+        LEFT JOIN dbo.Departamento AS d
+            ON v.veh_dep_idDepartamento = d.dep_idDepartamento
+        WHERE v.veh_emp_IdEmpresa = 'SHE';
+        ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+Traceback (most recent call last):
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near the keyword 'FROM'. (156) (SQLExecDirectW)")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main2.py", line 232, in <module>
+    main()
+    ~~~~^^
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main2.py", line 103, in main
+    vehiculos = pd.read_sql(
+        """
+    ...<11 lines>...
+        remote_db,
+    )
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\sql.py", line 736, in read_sql
+    return pandas_sql.read_query(
+           ~~~~~~~~~~~~~~~~~~~~~^
+        sql,
+        ^^^^
+    ...<6 lines>...
+        dtype=dtype,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\sql.py", line 1848, in read_query
+    result = self.execute(sql, params)
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\sql.py", line 1671, in execute
+    return self.con.exec_driver_sql(sql, *args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 1779, in exec_driver_sql
+    ret = self._execute_context(
+        dialect,
+    ...<5 lines>...
+        distilled_parameters,
+    )
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.ProgrammingError: (pyodbc.ProgrammingError) ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near the keyword 'FROM'. (156) (SQLExecDirectW)")
+[SQL: 
+        SELECT
+            v.veh_idVehiculo,
+            v.veh_Dominio,
+            d.dep_Descripcion AS Departamento,
+            --v.veh_Activo,
+            --v.veh_MotivoBaja
+        FROM dbo.Vehiculo AS v
+        LEFT JOIN dbo.Departamento AS d
+            ON v.veh_dep_idDepartamento = d.dep_idDepartamento
+        WHERE v.veh_emp_IdEmpresa = 'SHE';
+        ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-22 11:05:16,886 | INFO | === INICIO PROCESO ===
+2025-12-22 11:05:16,890 | INFO | Conectando a SQL Server...
+2025-12-22 11:05:16,946 | INFO | Leyendo vehículos...
+2025-12-22 11:05:21,503 | ERROR | ERROR: "En 'Vehiculos' faltan columnas: ['veh_Activo', 'veh_MotivoBaja']"
+Traceback (most recent call last):
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main2.py", line 230, in <module>
+    main()
+    ~~~~^^
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main2.py", line 117, in main
+    require_columns(vehiculos, ["veh_Dominio", "Departamento", "veh_Activo", "veh_MotivoBaja"], "Vehiculos")
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main2.py", line 63, in require_columns
+    raise KeyError(f"En '{df_name}' faltan columnas: {missing}")
+KeyError: "En 'Vehiculos' faltan columnas: ['veh_Activo', 'veh_MotivoBaja']"
+2025-12-22 11:05:40,423 | INFO | === INICIO PROCESO ===
+2025-12-22 11:05:40,425 | INFO | Conectando a SQL Server...
+2025-12-22 11:05:40,453 | INFO | Leyendo vehículos...
+2025-12-22 11:05:46,161 | ERROR | ERROR: 'veh_MotivoBaja'
+Traceback (most recent call last):
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'veh_MotivoBaja'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main2.py", line 230, in <module>
+    main()
+    ~~~~^^
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main2.py", line 131, in main
+    vehiculos["EstadoUnidad"] = vehiculos.apply(estado_unidad, axis=1)
+                                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 10381, in apply
+    return op.apply().__finalize__(self, method="apply")
+           ~~~~~~~~^^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\apply.py", line 916, in apply
+    return self.apply_standard()
+           ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\apply.py", line 1063, in apply_standard
+    results, res_index = self.apply_series_generator()
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\apply.py", line 1081, in apply_series_generator
+    results[i] = self.func(v, *self.args, **self.kwargs)
+                 ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main2.py", line 124, in estado_unidad
+    motivo = str(row["veh_MotivoBaja"]).strip() if pd.notna(row["veh_MotivoBaja"]) else ""
+                                                            ~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\series.py", line 1130, in __getitem__
+    return self._get_value(key)
+           ~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\series.py", line 1246, in _get_value
+    loc = self.index.get_loc(label)
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'veh_MotivoBaja'
+2025-12-22 11:05:55,348 | INFO | === INICIO PROCESO ===
+2025-12-22 11:05:55,350 | INFO | Conectando a SQL Server...
+2025-12-22 11:05:55,368 | INFO | Leyendo vehículos...
+2025-12-22 11:05:59,648 | INFO | Usando archivo: Viajes.xlsx
+2025-12-22 11:06:00,156 | INFO | Patentes en viajes: 150
+2025-12-22 11:06:00,156 | INFO | Patentes en vehiculos: 1964
+2025-12-22 11:06:00,157 | INFO | Intersección (matches posibles): 150
+2025-12-22 11:06:00,158 | INFO | Ejemplos NO matchean (viajes): []
+2025-12-22 11:06:00,158 | INFO | Muestra Grouping vs Patente (primeras 30):
+2025-12-22 11:06:00,159 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:06:00,160 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:06:00,160 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:06:00,161 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:06:00,161 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:06:00,162 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:06:00,162 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:06:00,162 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:06:00,163 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:06:00,163 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:06:00,164 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:06:00,164 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:06:00,164 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:06:00,165 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:06:00,165 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:06:00,165 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:06:00,165 | INFO |   001-AD644HZ  ->  AD644HZ
+2025-12-22 11:06:00,165 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:06:00,166 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:06:00,166 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:06:00,167 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:06:00,167 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:06:00,168 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:06:00,168 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:06:00,168 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:06:00,169 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:06:00,169 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:06:00,170 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:06:00,170 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:06:00,171 | INFO |   001-AF111AB  ->  AF111AB
+2025-12-22 11:06:00,172 | INFO | Vehículos con Departamento NULL: 11
+2025-12-22 11:06:00,917 | INFO | Exportado histórico: Viajes_Corregido_20251222_1106.xlsx
+2025-12-22 11:06:00,917 | INFO | Actualizado: Viajes_Corregido_LATEST.xlsx
+2025-12-22 11:06:00,918 | INFO | Resumen por EstadoUnidad:
+2025-12-22 11:06:00,918 | ERROR | ERROR: 'EstadoUnidad'
+Traceback (most recent call last):
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'EstadoUnidad'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main2.py", line 219, in <module>
+    main()
+    ~~~~^^
+  File "c:\Users\averg\OneDrive\Documentos\Scripts\Integraciones\main2.py", line 211, in main
+    for k, v in viajes["EstadoUnidad"].value_counts(dropna=False).items():
+                ~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "C:\Users\averg\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'EstadoUnidad'
+2025-12-22 11:06:33,241 | INFO | === INICIO PROCESO ===
+2025-12-22 11:06:33,243 | INFO | Conectando a SQL Server...
+2025-12-22 11:06:33,274 | INFO | Leyendo vehículos...
+2025-12-22 11:06:40,279 | INFO | Usando archivo: Viajes.xlsx
+2025-12-22 11:06:41,569 | INFO | Exportado histórico: Viajes_Corregido_20251222_1106.xlsx
+2025-12-22 11:06:41,569 | INFO | Actualizado: Viajes_Corregido_LATEST.xlsx
+2025-12-22 11:24:18,740 | INFO | === INICIO PROCESO ===
+2025-12-22 11:24:18,743 | INFO | Conectando a SQL Server...
+2025-12-22 11:24:18,767 | INFO | Leyendo vehículos (SHE)...
+2025-12-22 11:24:23,529 | INFO | Leyendo conductores (SHE)...
+2025-12-22 11:24:25,727 | INFO | Usando archivo: Viajes.xlsx
+2025-12-22 11:24:27,452 | INFO | Exportado histórico: Viajes_Corregido_20251222_1124.xlsx
+2025-12-22 11:24:27,453 | INFO | Actualizado: Viajes_Corregido_LATEST.xlsx
+2025-12-22 11:24:27,453 | INFO | Resumen Verificacion doble:
+2025-12-22 11:24:27,454 | INFO |   - Ok: 3603
+2025-12-22 11:24:27,455 | INFO |   - Sin alta IMSEG: 414
+2025-12-22 11:24:27,455 | INFO |   - Sin Loggeo: 390
+2025-12-22 11:24:27,455 | INFO |   - CUIL/DNI incorrecto: 23
+2025-12-22 11:24:27,456 | INFO |   - Formato Erroneo: 9
+2025-12-22 11:24:27,456 | INFO | === FIN OK ===
