@@ -1,2 +1,32 @@
+# Variables de entorno (NUNCA subir)
 .env
-.env.*
+_env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+*.egg-info/
+
+# Carpetas de datos de las integraciones
+**/input/
+**/output/
+**/logs/
+
+# Excel temporales
+~$*.xlsx
+~$*.xls
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
